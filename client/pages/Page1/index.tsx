@@ -67,7 +67,7 @@ export default function Page1Component() {
 function CreditUsageTableSkeleton() {
   return (
     <div className="rounded border border-[#D6D6D6] overflow-hidden">
-      <div className="bg-[#1A2E5A] h-[44px]" />
+      <div className="bg-[#111827] h-[44px]" />
       {Array.from({ length: 5 }).map((_, i) => (
         <div
           key={i}
