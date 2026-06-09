@@ -22,7 +22,7 @@ export default function CreditUsageTable({ users }: CreditUsageTableProps) {
     <div className="rounded border border-[#D6D6D6] overflow-hidden">
       <Table>
         <TableHeader>
-          <TableRow className="bg-[#1A2E5A] hover:bg-[#1A2E5A]">
+          <TableRow className="bg-[#111827] hover:bg-[#111827]">
             <TableHead className="text-white font-semibold text-sm py-3 px-4">
               User
             </TableHead>
